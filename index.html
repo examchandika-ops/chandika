@@ -598,7 +598,7 @@
         "1-1": "🎉 नयाँ वर्ष", "1-18": "🎉 मजदुर दिवस", "1-24": "🎉 प्रदेश भाषा दिवस",
         "2-14": "🎉 बक्ररित पर्व", "2-15": "🎉 गणतन्त्र दिवस", "4-18": "🌧️☔ वर्षे बिदा",
         "5-12": "🌧️ रक्षा बन्धन", "5-19": "🏝️📅 श्रीकृष्णाष्ठमी", "6-3": "📜 संविधान दिवस 🇳🇵",
-        "6-25": "🌱 घटस्थापना", "6-31": "🌿 फुलपाति", "7-1": "🗡️ महाअष्ठमी",
+        "6-25": "🌱 घटस्थापना", "6-31": "🌿 फुलपाति",
         "7-4": "🎊 विजयादशमी", "7-22": "लक्ष्मी पूजा 💰🪔🙏", "7-23": "गाइ तिहार 🐄🌸✨",
         "7-24": "गोरू तिहार 🐂🎉🚜", "7-25": "भाई टिका 🖌️👦👧❤️", "7-29": "🏖️ छठपर्व",
         "9-9": "🏖️ उभौली पर्व", "9-10": "🌧️ क्रिसमस डे", "9-15": "🏖️ तमु ल्होसार",
@@ -606,6 +606,16 @@
         "11-24": "🏖️ नारी दिवस", "11-25": "🌧️ ग्लाल्पो ल्होसार", "11-26": "🌧️☔ वर्षे बिदा"
     };
     
+    // भदौ 26, 30, 31 गते वर्षे बिदा (महिना नम्बर 5 = भदौ)
+    holidays["5-26"] = "🌧️☔ वर्षे बिदा";
+    holidays["5-30"] = "🌧️☔ वर्षे बिदा";
+    holidays["5-31"] = "🌧️☔ वर्षे बिदा";
+    
+    // कात्तिक 2 महाअष्ठमी र 3 गते महानवमी (महिना नम्बर 7 = कात्तिक)
+    holidays["7-2"] = "🗡️ महानवमी";
+    holidays["7-3"] = "🗡️ महानवमी";
+    
+    // दशै बिदाको रेन्ज (पहिलेको जस्तै)
     for (let i = 26; i <= 30; i++) holidays[`6-${i}`] = "🏖️ दशै बिदा";
     for (let i = 19; i <= 29; i++) holidays[`4-${i}`] = "🌧️☔ वर्षे बिदा";
     for (let i = 5; i <= 7; i++) holidays[`7-${i}`] = "🏖️ दशै बिदा";
@@ -615,21 +625,31 @@
     holidays["8-4"] = "🌧️☔ वर्षे बिदा";
 
     let activities = {
-        "1-30": "🏛️ कक्षा ११ नतिजा", "1-31": "🏛️ Staff meeting", "2-8": "🗳️ विद्यालय मतदान",
-        "2-26": "🗳️ छात्रावृत्ति वितरण", "2-29": "🥎 🏛️ Staff meeting", "3-26": "🗳️ चित्रकला/Quiz",
-        "3-32": "🏛️ Staff meeting", "4-7": "✍️ English Exam", "4-8": "✍️ Nepali Exam",
-        "4-11": "✍️ Mathematic Exam", "4-12": "✍️ Science Exam", "4-13": "✍️ Local/Social Exam",
-        "4-14": "✍️ HPE/OPT1 Exam", "4-15": "✍️ OPT2 Exam/Staff meeting", "5-25": "🏛️ Staff meeting",
-        "5-29": "✍️ बाल दिवस", "6-2": "🗳️ गणित तथा विज्ञान प्रदर्शनी", "6-23": "🗳️ दशै विशेष कार्यक्रम",
-        "8-28": "🏛️ Staff meeting", "8-29": "✍️ English Exam", "9-2": "✍️ Nepali Exam",
-        "9-1": "✍️ Mathematic Exam", "9-3": "✍️ Social Exam/serofero", "9-6": "✍️ Science Exam/Local(1-3)",
-        "9-7": "✍️ HPE/OPT1 Exam/School(0-3)", "9-8": "✍️ School(0-3)/Local/OPT2 Exam", "9-30": "🏛️ Staff meeting",
-        "10-8": "🗳️ योगा कार्यक्रम", "10-28": "🗳️ श्रीपञ्चमी", "10-29": "🏛️ Staff meeting",
-        "11-10": "🗳️ खेलकुद", "11-11": "🗳️ विद्यालय वार्षिकोत्सव", "11-28": "🏛️ Staff meeting",
-        "12-18": "✍️ English Exam", "12-19": "✍️ Nepali Exam", "12-22": "✍️ Mathematic Exam",
-        "12-23": "✍️ Social Exam", "12-24": "✍️ HPE/OPT1 Exam", "12-25": "✍️ Science Exam",
-        "12-26": "✍️ Local/OPT2 Exam", "12-30": "🏆📊🎉 नतिजा प्रकाशन/Staff meeting"
+        "1-30": "🏛️ कक्षा ११ नतिजा", "1-31": "🏛️ Staff meeting 🧑‍🏫👥",
+        "2-8": "🗳️ विद्यालय मतदान", "2-26": "🗳️ छात्रावृत्ति वितरण",
+        "2-29": "🥎 🏛️ Staff meeting 🧑‍🏫👥", "3-26": "🗳️ चित्रकला/Quiz",
+        "3-32": "🏛️ Staff meeting 🧑‍🏫👥", "4-7": "✍️ English Exam",
+        "4-8": "✍️ Nepali Exam", "4-11": "✍️ Mathematic Exam",
+        "4-12": "✍️ Science Exam", "4-13": "✍️ Local/Social Exam",
+        "4-14": "✍️ HPE/OPT1 Exam", "4-15": "✍️ OPT2 Exam/Staff meeting 🧑‍🏫👥",
+        "5-25": "🏛️ Staff meeting 🧑‍🏫👥", "5-29": "✍️ बाल दिवस",
+        "6-2": "🗳️ गणित तथा विज्ञान प्रदर्शनी", "6-23": "🗳️ दशै विशेष कार्यक्रम",
+        "8-28": "🏛️ Staff meeting 🧑‍🏫👥", "8-29": "✍️ English Exam",
+        "9-2": "✍️ Nepali Exam", "9-1": "✍️ Mathematic Exam",
+        "9-3": "✍️ Social Exam/serofero", "9-6": "✍️ Science Exam/Local(1-3)",
+        "9-7": "✍️ HPE/OPT1 Exam/School(0-3)", "9-8": "✍️ School(0-3)/Local/OPT2 Exam",
+        "9-30": "🏛️ Staff meeting 🧑‍🏫👥", "10-8": "🗳️ योगा कार्यक्रम",
+        "10-28": "🗳️ श्रीपञ्चमी", "10-29": "🏛️ Staff meeting 🧑‍🏫👥",
+        "11-10": "🗳️ खेलकुद", "11-11": "🗳️ विद्यालय वार्षिकोत्सव",
+        "11-28": "🏛️ Staff meeting 🧑‍🏫👥", "12-18": "✍️ English Exam",
+        "12-19": "✍️ Nepali Exam", "12-22": "✍️ Mathematic Exam",
+        "12-23": "✍️ Social Exam", "12-24": "✍️ HPE/OPT1 Exam",
+        "12-25": "✍️ Science Exam", "12-26": "✍️ Local/OPT2 Exam",
+        "12-30": "🏆📊🎉 नतिजा प्रकाशन/Staff meeting 🧑‍🏫👥"
     };
+    
+    // फागुन 11 गते birthday emoji (महिना नम्बर 11 = फागुन)
+    activities["11-11"] = "🎂 birthday wala emo 🎂";
     
     for (let i = 15; i <= 17; i++) activities[`1-${i}`] = "🏖️ भर्ना अभियान";
 
@@ -691,9 +711,12 @@
         return `${Math.abs(diff)} दिन अघि`;
     }
 
-    function getEmojiForDay(isHoliday, isActivity, activityText) {
+    function getEmojiForDay(isHoliday, isActivity, activityText, holidayText) {
+        if (isHoliday && holidayText && holidayText.includes('वर्षे बिदा')) return '🌧️☔';
         if (isHoliday) return '🎉';
         if (isActivity && activityText && activityText.includes('Exam')) return '✍️';
+        if (isActivity && activityText && activityText.includes('Staff meeting')) return '🧑‍🏫👥';
+        if (isActivity && activityText && activityText.includes('birthday')) return '🎂';
         if (isActivity) return '📌';
         return '';
     }
@@ -729,7 +752,7 @@
             if (isHoliday && !isToday) dayDiv.classList.add('holiday-day');
             if (isActivity && !isHoliday && !isToday) dayDiv.classList.add('activity-day');
             
-            const emoji = getEmojiForDay(isHoliday, isActivity, activities[key]);
+            const emoji = getEmojiForDay(isHoliday, isActivity, activities[key], holidays[key]);
             dayDiv.innerHTML = `<div class="day-number">${day}</div><div class="day-emoji">${emoji}</div>`;
             dayDiv.onclick = (function(m, d) { return function() { showDateDetails(m, d); }; })(monthNum, day);
             grid.appendChild(dayDiv);
